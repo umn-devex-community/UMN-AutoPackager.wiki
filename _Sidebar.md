@@ -1,1 +1,1 @@
-[Home](_Sidebar.md)
+[Home](home)
