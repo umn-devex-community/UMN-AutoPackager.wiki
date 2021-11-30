@@ -37,7 +37,7 @@ param(
     $GlobalConfig,
 
     [Parameter(Mandatory = $true)]
-    $PackageConfig,
+    $PackageConfig
 )
 
 # Code to get the current version
